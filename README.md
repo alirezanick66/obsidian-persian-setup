@@ -48,9 +48,10 @@
 3. از مسیر `Settings → Editor` گزینه **Right-to-left (RTL)** را روشن کنید.
 
 ### ۲. فعال‌سازی فایل‌های CSS
-1. این ریپو را دانلود کنید (**Code → Download ZIP**) و فایل‌های داخل پوشه [`snippets/`](./snippets/) را استخراج کنید.
+1. فایل فشرده ۵ اسنیپت را با یک کلیک دانلود و استخراج کنید:  
+   📥 **[دانلود مستقیم ۵ فایل CSS (`obsidian-persian-snippets.zip`)](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest/download/obsidian-persian-snippets.zip)** *(یا از صفحه [Releases](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest))*
 2. در Obsidian به مسیر `Settings → Appearance → CSS snippets` بروید و روی آیکون پوشه (📂) کلیک کنید.
-3. هر ۵ فایل `.css` را داخل این پوشه کپی کنید.
+3. هر ۵ فایل `.css` استخراج‌شده را داخل این پوشه کپی کنید.
 4. دکمه رفرش (🔄) را بزنید و اسنیپت‌های مورد نظر را فعال کنید.
 
 ---
