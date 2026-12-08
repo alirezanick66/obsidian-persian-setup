@@ -1,0 +1,33 @@
+.callout[data-callout] {
+  border-radius: 10px;
+  border-right: 3px solid rgb(var(--callout-color)) !important; /* خط کناری نازک‌تر = مینیمال‌تر */
+  padding: 10px 14px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* استثناها */
+.callout[data-callout="quote"],
+.callout[data-callout="question"] {
+  border-radius: 14px;
+}
+
+.callout[data-callout] .callout-title {
+  margin-bottom: 0.3em;
+}
+
+/* فاصله‌های عنوان */
+.callout[data-callout="hint"] .callout-title {
+  margin-top: 0.3em;
+}
+
+/* فاصله بالای quote داخل hint */
+.callout[data-callout="hint"] .callout[data-callout="quote"] {
+  margin-top: 2em;
+}
+
+
+/* ── محتوا ── */
+.callout[data-callout] .callout-content {
+  font-size: 0.94em;
+  line-height: 1.6;
+}

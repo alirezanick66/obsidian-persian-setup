@@ -1,0 +1,12 @@
+/* حذف خط زیر هدر H2 در تمام حالت‌ها */
+
+/* حالت Live Preview و Source */
+.cm-line.HyperMD-header-2 {
+  border-bottom: none !important;
+}
+
+/* حالت Reading View */
+.markdown-rendered h2,
+.markdown-preview-view h2 {
+  border-bottom: none !important;
+}

@@ -1,0 +1,20 @@
+/* ── اضافه کردن فاصله هدر 2 به متن پایینیش ── */
+
+.cm-header.cm-header-2 {
+    display: inline-block;
+    margin-bottom: 7px !important;
+}
+
+/* ── اضافه کردن فاصله هدر 3 به متن پایینیش ── */
+
+.cm-header.cm-header-3 {
+    display: inline-block;
+    margin-bottom: 7px !important;
+}
+
+/* ── اضافه کردن فاصله هدر 4 به متن پایینیش ── */
+
+.cm-header.cm-header-4 {
+    display: inline-block;
+    margin-bottom: 7px !important;
+}
