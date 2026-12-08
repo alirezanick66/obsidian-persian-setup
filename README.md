@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# 🇮🇷 Obsidian Persian Setup
+# ستاپ فارسی Obsidian
 
 مجموعه‌ای سبک، مینیمال و تست‌شده برای **فارسی‌سازی اصولی (RTL)** و **زیباتر کردن ظاهر نوت‌ها** در Obsidian — بدون نیاز به پلاگین‌های سنگین و باگ‌دار.
 
@@ -48,8 +48,8 @@
 3. از مسیر `Settings → Editor` گزینه **Right-to-left (RTL)** را روشن کنید.
 
 ### ۲. فعال‌سازی فایل‌های CSS
-1. فایل فشرده ۵ اسنیپت را با یک کلیک دانلود و استخراج کنید:  
-   📥 **[دانلود مستقیم ۵ فایل CSS (`obsidian-persian-snippets.zip`)](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest/download/obsidian-persian-snippets.zip)** *(یا از صفحه [Releases](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest))*
+1. فایل فشرده رو دانلود و استخراج کنید:  
+   📥 **[`obsidian-persian-snippets.zip`](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest/download/obsidian-persian-snippets.zip)** *(صفحه [Releases](https://github.com/alirezanick66/obsidian-persian-setup/releases/latest))*
 2. در Obsidian به مسیر `Settings → Appearance → CSS snippets` بروید و روی آیکون پوشه (📂) کلیک کنید.
 3. هر ۵ فایل `.css` استخراج‌شده را داخل این پوشه کپی کنید.
 4. دکمه رفرش (🔄) را بزنید و اسنیپت‌های مورد نظر را فعال کنید.
